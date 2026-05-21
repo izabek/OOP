@@ -1,0 +1,18 @@
+[
+  {
+    "place": "Kyrgysztan",
+    "weight": "3000km"
+  },
+  {
+    "place": "biwkek",
+    "weight": "4000km"
+  },
+  {
+    "place": "OSH",
+    "weight": "5000km"
+  },
+  {
+    "place": "TALAS",
+    "weight": "6000km"
+  }
+]
